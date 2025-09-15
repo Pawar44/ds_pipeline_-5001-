@@ -1,0 +1,89 @@
+[2025-09-04-17-02-56-221]
+Actions=@Invalid()
+Application=lxqt-config-monitor
+Body=
+Hints=@Variant(\0\0\0\b\0\0\0\0)
+Icon=
+Summary=Default monitor settings have been applied. Use lxqt-config-monitor for adjusting your monitor settings.
+TimeOut=10000
+
+[2025-09-06-10-06-01-271]
+Actions=@Invalid()
+Application=lxqt-config-monitor
+Body=
+Hints=@Variant(\0\0\0\b\0\0\0\0)
+Icon=
+Summary=Default monitor settings have been applied. Use lxqt-config-monitor for adjusting your monitor settings.
+TimeOut=10000
+
+[2025-09-06-10-06-10-281]
+Actions=@Invalid()
+Application=lubuntu-update
+Body="Updates available!<br/><br/>30 to upgrade, 1 to install, and 0 to remove.<br/><br/>Click the tray icon to install the updates."
+Hints=@Variant(\0\0\0\b\0\0\0\0)
+Icon=dialog-information
+Summary=
+TimeOut=10000
+
+[2025-09-08-08-11-32-178]
+Actions=@Invalid()
+Application=lxqt-config-monitor
+Body=
+Hints=@Variant(\0\0\0\b\0\0\0\0)
+Icon=
+Summary=Default monitor settings have been applied. Use lxqt-config-monitor for adjusting your monitor settings.
+TimeOut=10000
+
+[2025-09-08-16-40-18-215]
+Actions=@Invalid()
+Application=lxqt-config-monitor
+Body=
+Hints=@Variant(\0\0\0\b\0\0\0\0)
+Icon=
+Summary=Default monitor settings have been applied. Use lxqt-config-monitor for adjusting your monitor settings.
+TimeOut=10000
+
+[2025-09-08-16-40-25-217]
+Actions=@Invalid()
+Application=lubuntu-update
+Body="Updates available!<br/><br/>30 to upgrade, 1 to install, and 0 to remove.<br/><br/>Click the tray icon to install the updates."
+Hints=@Variant(\0\0\0\b\0\0\0\0)
+Icon=dialog-information
+Summary=
+TimeOut=10000
+
+[2025-09-12-12-29-29-668]
+Actions=@Invalid()
+Application=lxqt-config-monitor
+Body=
+Hints=@Variant(\0\0\0\b\0\0\0\0)
+Icon=
+Summary=Default monitor settings have been applied. Use lxqt-config-monitor for adjusting your monitor settings.
+TimeOut=10000
+
+[2025-09-12-13-29-53-558]
+Actions=@Invalid()
+Application=lxqt-config-monitor
+Body=
+Hints=@Variant(\0\0\0\b\0\0\0\0)
+Icon=
+Summary=Default monitor settings have been applied. Use lxqt-config-monitor for adjusting your monitor settings.
+TimeOut=10000
+
+[2025-09-13-18-18-54-659]
+Actions=@Invalid()
+Application=lxqt-config-monitor
+Body=
+Hints=@Variant(\0\0\0\b\0\0\0\0)
+Icon=
+Summary=Default monitor settings have been applied. Use lxqt-config-monitor for adjusting your monitor settings.
+TimeOut=10000
+
+[2025-09-13-18-19-00-659]
+Actions=@Invalid()
+Application=lubuntu-update
+Body="Updates available!<br/><br/>37 to upgrade, 1 to install, and 0 to remove.<br/><br/>Click the tray icon to install the updates."
+Hints=@Variant(\0\0\0\b\0\0\0\0)
+Icon=dialog-information
+Summary=
+TimeOut=10000

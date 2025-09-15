@@ -1,0 +1,15 @@
+# This file is written by xdg-user-dirs-update
+# If you want to change or add directories, just edit the line you're
+# interested in. All local changes will be retained on the next run.
+# Format is XDG_xxx_DIR="$HOME/yyy", where yyy is a shell-escaped
+# homedir-relative path, or XDG_xxx_DIR="/yyy", where /yyy is an
+# absolute path. No other format is supported.
+# 
+XDG_DESKTOP_DIR="/home/dbda/Desktop"
+XDG_DOWNLOAD_DIR="/home/dbda/Downloads"
+XDG_TEMPLATES_DIR="/home/dbda/Templates"
+XDG_PUBLICSHARE_DIR="/home/dbda/Public"
+XDG_DOCUMENTS_DIR="/home/dbda/Documents"
+XDG_MUSIC_DIR="/home/dbda/Music"
+XDG_PICTURES_DIR="/home/dbda/Pictures"
+XDG_VIDEOS_DIR="/home/dbda/Videos"

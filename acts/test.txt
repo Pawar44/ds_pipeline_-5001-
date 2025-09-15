@@ -1,0 +1,1 @@
+ I want to compress this file and see how much reduction in size i can achieve. Is the compression really working? Would it really reduce the file size?

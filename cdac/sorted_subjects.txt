@@ -1,0 +1,5 @@
+python
+linux
+java
+databases
+big data
